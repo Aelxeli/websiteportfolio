@@ -22,7 +22,7 @@ Basta dar dois cliques em `index.html`. O site funciona direto no navegador, sem
 Para testar como se estivesse publicado, abra esta pasta no VS Code e use a extensão **Live Server**, ou rode:
 
 ```powershell
-cd "C:\Users\eliel\Documents\tech-no-dia-dia"
+cd  tech-no-dia-dia
 python -m http.server 8080
 ```
 
@@ -30,27 +30,9 @@ Depois acesse `http://localhost:8080`.
 
 ## O que editar antes de publicar
 
-### 1. WhatsApp e telefone
+###  1.  Contato  e  identificação
 
-O contato configurado é **(79) 98117-3409** e o link do WhatsApp usa `5579981173409`.
-
-- A constante `WHATSAPP` em `assets/js/main.js` já está com esse número.
-- Os links `wa.me` e o `tel:` dos dois arquivos HTML também já estão atualizados.
-- Se o número mudar, faça a substituição em `assets/js/main.js` e nos dois HTMLs.
-
-### 2. Instagram e e-mail
-
-- Instagram: o perfil configurado é `https://www.instagram.com/tecnodiadia/` nos dois HTMLs.
-- E-mail: o endereço configurado é `t3chnodiadia@gmail.com` nos dois HTMLs.
-
-### 3. Nome do responsável e CNPJ
-
-Os dados já estão preenchidos como:
-
-- **Responsável técnico:** Eliel Alexsander
-- **CNPJ:** 69.008.173/0001-52
-
-Eles aparecem no rodapé das duas páginas e no bloco de assinatura da seção **CFTV em operação**. Se algum dado mudar, faça a substituição nos dois arquivos HTML e também no `README.md`.
+Dados  de  contato  e  identificação  da  empresa  não  são  publicados  neste  repositório.  Configure-os  localmente  nos  arquivos  do  site  antes  da  publicação,  sem  registrar  telefone,  e-mail,  nome  do  responsável  ou  CNPJ  no  README.
 
 ### 4. Portfólio de serviços
 
@@ -118,7 +100,6 @@ A logo da Tech no Dia Dia está em `assets/img/logo-tech.png` e é usada no cabe
 - Segunda página de segurança com 4 serviços detalhados, calculadora de orçamento, FAQ e avaliações.
 - Portfólio com oito fotos de serviços realizados na página inicial.
 - Galeria de CFTV com quatro imagens tratadas nas cores do site.
-- Identificação do responsável técnico e CNPJ no rodapé e na seção de CFTV.
 - FAQ em acordeão.
 - Botão flutuante de WhatsApp.
 - Animações suaves e respeito a `prefers-reduced-motion`.
@@ -133,4 +114,3 @@ Opções simples e gratuitas:
 3. **GitHub Pages** — envie os arquivos para um repositório e ative o Pages.
 4. **Hospedagem tradicional** — envie o conteúdo da pasta para `public_html` via FTP.
 
-Depois de publicar, vale comprar um domínio como `technodiadia.com.br` e apontar para a hospedagem.
